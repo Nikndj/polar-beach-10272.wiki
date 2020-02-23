@@ -1,7 +1,49 @@
-![Center-aligned image](https://github.com/Nikndj/polar-beach-10272/blob/master/download.png)
+<div align="center">
 
-.right[![Right-aligned image](https://images-na.ssl-images-amazon.com/images/G/01/img15/pet-products/small-tiles/23695_pets_vertical_store_dogs_small_tile_8._CB312176604_.jpg)]
+![](https://github.com/Nikndj/polar-beach-10272/blob/master/download.png)
+
+</div>
 
 Welcome to the polar-beach-10272 wiki!
+
+
+<table>
+    <tr>
+        <td>API Name</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Description</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Resource URI</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>HTTP Req Type</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Req Content Type</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Res Content Type</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Request Body</td>
+        <td>
+            BananaJoe
+        </td>
+        <td>
+            BananaJoe
+        </td>
+    </tr>
+
+    
+</table>
+
 
 
